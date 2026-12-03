@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/mentora_logo.png" alt="Mentora logo" width="320"></p>
+
 # Mentora: Predicting Workplace Mental-Health Treatment-Seeking
 
 Mentora is a data science project that predicts whether an employee in the technology industry will seek mental-health treatment, and identifies the workplace and personal factors that drive that decision. The aim is to help employers move from general awareness to targeted, data-driven support.
